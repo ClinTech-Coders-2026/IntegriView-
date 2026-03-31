@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\controllers\\pacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:controllers\\pacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\controllers\\payerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:controllers\\payerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\services\\anthropicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:services\\anthropicservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\priorauthorizationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:priorauthorizationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|c:\\users\\jagadeeswari.mullu\\source\\repos\\ai hackathon\\backend\\priorauthorizationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4ACC9A-C682-F2A4-F45E-EE6985A1C867}|PriorAuthorizationAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T09:05:20.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:00:56.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PaController.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\PaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaController.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\PaController.cs",
+              "RelativeToolTip": "Controllers\\PaController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:07:36.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PayersController.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\PayersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PayersController.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\PayersController.cs",
+              "RelativeToolTip": "Controllers\\PayersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:06:38.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:05:49.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AiController.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\AiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AiController.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Controllers\\AiController.cs",
+              "RelativeToolTip": "Controllers\\AiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:08:14.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T18:30:33.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Models\\Dtos.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Models\\Dtos.cs",
+              "RelativeToolTip": "Models\\Dtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:59:57.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnthropicService.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Services\\AnthropicService.cs",
+              "RelativeDocumentMoniker": "Services\\AnthropicService.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Services\\AnthropicService.cs",
+              "RelativeToolTip": "Services\\AnthropicService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:35:44.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:07:59.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "Models\\Entities.cs",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Models\\Entities.cs",
+              "RelativeToolTip": "Models\\Entities.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswDQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:59:14.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PriorAuthorizationAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\PriorAuthorizationAPI.csproj",
+              "RelativeDocumentMoniker": "PriorAuthorizationAPI.csproj",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\PriorAuthorizationAPI.csproj",
+              "RelativeToolTip": "PriorAuthorizationAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T17:53:57.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\jagadeeswari.mullu\\source\\repos\\AI Hackathon\\Backend\\PriorAuthorizationAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T14:13:35.148Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
